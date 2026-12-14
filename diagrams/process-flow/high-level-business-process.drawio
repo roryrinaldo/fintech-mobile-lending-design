@@ -1,0 +1,172 @@
+<mxfile host="app.diagrams.net">
+  <diagram name="Page-1" id="2jsgmvgerSFcSo_slevS">
+    <mxGraphModel grid="1" page="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" pageScale="1" pageWidth="850" pageHeight="1100" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="m6zx_nbsMuTeeZ7Z8bjs-17" edge="1" parent="1" source="uJXW1tVCpfuoi_l1NA4z-2" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;defaultLabelBackgroundColor=page;labelPadding=0 4;" target="m6zx_nbsMuTeeZ7Z8bjs-1" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="uJXW1tVCpfuoi_l1NA4z-2" parent="1" style="rounded=1;whiteSpace=wrap;html=1;roundedPerimeter=1;arcSize=50;fillColor=#dae8fc;strokeColor=none;" value="Start" vertex="1">
+          <mxGeometry height="40" width="120" x="364.5" y="355" as="geometry" />
+        </mxCell>
+        <mxCell id="m6zx_nbsMuTeeZ7Z8bjs-18" edge="1" parent="1" source="uJXW1tVCpfuoi_l1NA4z-8" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;defaultLabelBackgroundColor=page;labelPadding=0 4;" target="m6zx_nbsMuTeeZ7Z8bjs-12" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="uJXW1tVCpfuoi_l1NA4z-8" parent="1" style="whiteSpace=wrap;html=1;dashed=0;fillColor=#dae8fc;strokeColor=none;" value="Login" vertex="1">
+          <mxGeometry height="60" width="120" x="365" y="575" as="geometry" />
+        </mxCell>
+        <mxCell id="m6zx_nbsMuTeeZ7Z8bjs-38" edge="1" parent="1" source="uJXW1tVCpfuoi_l1NA4z-10" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;defaultLabelBackgroundColor=page;labelPadding=0 4;exitX=0.5;exitY=1;exitDx=0;exitDy=0;" target="uJXW1tVCpfuoi_l1NA4z-30">
+          <mxGeometry relative="1" x="0.0301" as="geometry">
+            <Array as="points">
+              <mxPoint x="705" y="1540" />
+              <mxPoint x="450" y="1540" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="uJXW1tVCpfuoi_l1NA4z-10" parent="1" style="whiteSpace=wrap;html=1;dashed=0;fillColor=#dae8fc;strokeColor=none;" value="View loan application status" vertex="1">
+          <mxGeometry height="60" width="130" x="640" y="855" as="geometry" />
+        </mxCell>
+        <mxCell id="uJXW1tVCpfuoi_l1NA4z-15" edge="1" parent="1" source="uJXW1tVCpfuoi_l1NA4z-12" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;defaultLabelBackgroundColor=page;labelPadding=0 4;exitX=0;exitY=0.5;exitDx=0;exitDy=0;" target="uJXW1tVCpfuoi_l1NA4z-14" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="uJXW1tVCpfuoi_l1NA4z-24" connectable="0" parent="uJXW1tVCpfuoi_l1NA4z-15" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];inheritText=1;defaultLabelBackgroundColor=page;labelPadding=0 4;" value="No" vertex="1">
+          <mxGeometry relative="1" x="-0.2486" y="-2" as="geometry">
+            <mxPoint as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="uJXW1tVCpfuoi_l1NA4z-17" edge="1" parent="1" source="uJXW1tVCpfuoi_l1NA4z-12" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;defaultLabelBackgroundColor=page;labelPadding=0 4;exitX=1;exitY=0.5;exitDx=0;exitDy=0;" target="uJXW1tVCpfuoi_l1NA4z-16" value="Yes">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="uJXW1tVCpfuoi_l1NA4z-12" parent="1" style="rhombus;whiteSpace=wrap;html=1;shapeInside=1;fillColor=#fff2cc;strokeColor=none;" value="Eligible to apply?" vertex="1">
+          <mxGeometry height="90" width="100" x="290" y="840" as="geometry" />
+        </mxCell>
+        <mxCell id="m6zx_nbsMuTeeZ7Z8bjs-31" edge="1" parent="1" source="uJXW1tVCpfuoi_l1NA4z-14" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;defaultLabelBackgroundColor=page;labelPadding=0 4;exitX=0.5;exitY=1;exitDx=0;exitDy=0;" target="uJXW1tVCpfuoi_l1NA4z-30">
+          <mxGeometry relative="1" x="-0.0343" as="geometry">
+            <Array as="points">
+              <mxPoint x="240" y="1540" />
+              <mxPoint x="400" y="1540" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="uJXW1tVCpfuoi_l1NA4z-14" parent="1" style="whiteSpace=wrap;html=1;fillColor=#dae8fc;strokeColor=none;" value="Inform user of Restriction" vertex="1">
+          <mxGeometry height="60" width="120" x="180" y="990" as="geometry" />
+        </mxCell>
+        <mxCell id="uJXW1tVCpfuoi_l1NA4z-19" edge="1" parent="1" source="uJXW1tVCpfuoi_l1NA4z-16" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;defaultLabelBackgroundColor=page;labelPadding=0 4;" target="uJXW1tVCpfuoi_l1NA4z-18" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="uJXW1tVCpfuoi_l1NA4z-16" parent="1" style="whiteSpace=wrap;html=1;fillColor=#dae8fc;strokeColor=none;" value="Submit Loan Application" vertex="1">
+          <mxGeometry height="60" width="120" x="364.5" y="990" as="geometry" />
+        </mxCell>
+        <mxCell id="uJXW1tVCpfuoi_l1NA4z-21" edge="1" parent="1" source="uJXW1tVCpfuoi_l1NA4z-18" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;defaultLabelBackgroundColor=page;labelPadding=0 4;" target="uJXW1tVCpfuoi_l1NA4z-20" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="uJXW1tVCpfuoi_l1NA4z-18" parent="1" style="whiteSpace=wrap;html=1;fillColor=#dae8fc;strokeColor=none;" value="Process Loan Application" vertex="1">
+          <mxGeometry height="60" width="120" x="364.5" y="1090" as="geometry" />
+        </mxCell>
+        <mxCell id="uJXW1tVCpfuoi_l1NA4z-23" edge="1" parent="1" source="uJXW1tVCpfuoi_l1NA4z-20" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;defaultLabelBackgroundColor=page;labelPadding=0 4;" target="uJXW1tVCpfuoi_l1NA4z-22" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="uJXW1tVCpfuoi_l1NA4z-25" connectable="0" parent="uJXW1tVCpfuoi_l1NA4z-23" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];inheritText=1;defaultLabelBackgroundColor=page;labelPadding=0 4;" value="Rejected" vertex="1">
+          <mxGeometry relative="1" x="-0.2209" y="-1" as="geometry">
+            <mxPoint as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="uJXW1tVCpfuoi_l1NA4z-27" edge="1" parent="1" source="uJXW1tVCpfuoi_l1NA4z-20" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;defaultLabelBackgroundColor=page;labelPadding=0 4;" target="uJXW1tVCpfuoi_l1NA4z-26" value="Approved">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="uJXW1tVCpfuoi_l1NA4z-20" parent="1" style="rhombus;whiteSpace=wrap;html=1;shapeInside=1;fillColor=#fff2cc;strokeColor=none;" value="Application Decision ?" vertex="1">
+          <mxGeometry height="110" width="120" x="365" y="1190" as="geometry" />
+        </mxCell>
+        <mxCell id="m6zx_nbsMuTeeZ7Z8bjs-32" edge="1" parent="1" source="uJXW1tVCpfuoi_l1NA4z-22" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;entryX=0.5;entryY=0;entryDx=0;entryDy=0;defaultLabelBackgroundColor=page;labelPadding=0 4;" target="uJXW1tVCpfuoi_l1NA4z-30">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="uJXW1tVCpfuoi_l1NA4z-22" parent="1" style="whiteSpace=wrap;html=1;fillColor=#dae8fc;strokeColor=none;" value="Record rejection" vertex="1">
+          <mxGeometry height="60" width="120" x="364.5" y="1360" as="geometry" />
+        </mxCell>
+        <mxCell id="m6zx_nbsMuTeeZ7Z8bjs-36" edge="1" parent="1" source="uJXW1tVCpfuoi_l1NA4z-26" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;defaultLabelBackgroundColor=page;labelPadding=0 4;" target="m6zx_nbsMuTeeZ7Z8bjs-35" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="uJXW1tVCpfuoi_l1NA4z-26" parent="1" style="whiteSpace=wrap;html=1;fillColor=#dae8fc;strokeColor=none;" value="Record approval" vertex="1">
+          <mxGeometry height="60" width="120" x="555" y="1360" as="geometry" />
+        </mxCell>
+        <mxCell id="uJXW1tVCpfuoi_l1NA4z-30" parent="1" style="rounded=1;whiteSpace=wrap;html=1;roundedPerimeter=1;arcSize=50;fillColor=#dae8fc;strokeColor=#6c8ebf;" value="End" vertex="1">
+          <mxGeometry height="40" width="120" x="365" y="1590" as="geometry" />
+        </mxCell>
+        <mxCell id="m6zx_nbsMuTeeZ7Z8bjs-4" edge="1" parent="1" source="m6zx_nbsMuTeeZ7Z8bjs-1" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;entryX=0.5;entryY=0;entryDx=0;entryDy=0;defaultLabelBackgroundColor=page;labelPadding=0 4;" target="m6zx_nbsMuTeeZ7Z8bjs-2">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="m6zx_nbsMuTeeZ7Z8bjs-7" connectable="0" parent="m6zx_nbsMuTeeZ7Z8bjs-4" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];inheritText=1;defaultLabelBackgroundColor=page;labelPadding=0 4;" value="No" vertex="1">
+          <mxGeometry relative="1" x="-0.2137" y="-2" as="geometry">
+            <mxPoint as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="m6zx_nbsMuTeeZ7Z8bjs-6" edge="1" parent="1" source="m6zx_nbsMuTeeZ7Z8bjs-1" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;defaultLabelBackgroundColor=page;labelPadding=0 4;" target="uJXW1tVCpfuoi_l1NA4z-8">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="m6zx_nbsMuTeeZ7Z8bjs-9" connectable="0" parent="m6zx_nbsMuTeeZ7Z8bjs-6" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];inheritText=1;defaultLabelBackgroundColor=page;labelPadding=0 4;" value="Yes" vertex="1">
+          <mxGeometry relative="1" x="-0.4037" y="-2" as="geometry">
+            <mxPoint as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="m6zx_nbsMuTeeZ7Z8bjs-1" parent="1" style="rhombus;whiteSpace=wrap;html=1;shapeInside=1;fillColor=#fff2cc;strokeColor=none;" value="Registered User ?" vertex="1">
+          <mxGeometry height="90" width="100" x="375" y="440" as="geometry" />
+        </mxCell>
+        <mxCell id="m6zx_nbsMuTeeZ7Z8bjs-5" edge="1" parent="1" source="m6zx_nbsMuTeeZ7Z8bjs-2" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;defaultLabelBackgroundColor=page;labelPadding=0 4;exitX=0.5;exitY=1;exitDx=0;exitDy=0;" target="uJXW1tVCpfuoi_l1NA4z-8">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="m6zx_nbsMuTeeZ7Z8bjs-2" parent="1" style="html=1;dashed=0;whiteSpace=wrap;fillColor=#dae8fc;strokeColor=none;" value="Registration" vertex="1">
+          <mxGeometry height="50" width="100" x="217.5" y="530" as="geometry" />
+        </mxCell>
+        <mxCell id="m6zx_nbsMuTeeZ7Z8bjs-19" edge="1" parent="1" source="m6zx_nbsMuTeeZ7Z8bjs-12" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;defaultLabelBackgroundColor=page;labelPadding=0 4;exitX=0.5;exitY=1;exitDx=0;exitDy=0;" target="uJXW1tVCpfuoi_l1NA4z-10">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="m6zx_nbsMuTeeZ7Z8bjs-22" connectable="0" parent="m6zx_nbsMuTeeZ7Z8bjs-19" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];inheritText=1;defaultLabelBackgroundColor=page;labelPadding=0 4;" value="Track Application" vertex="1">
+          <mxGeometry relative="1" x="-0.2949" y="5" as="geometry">
+            <mxPoint as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="m6zx_nbsMuTeeZ7Z8bjs-24" edge="1" parent="1" source="m6zx_nbsMuTeeZ7Z8bjs-12" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;entryX=0.5;entryY=0;entryDx=0;entryDy=0;defaultLabelBackgroundColor=page;labelPadding=0 4;" target="m6zx_nbsMuTeeZ7Z8bjs-23">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="m6zx_nbsMuTeeZ7Z8bjs-27" connectable="0" parent="m6zx_nbsMuTeeZ7Z8bjs-24" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];inheritText=1;defaultLabelBackgroundColor=page;labelPadding=0 4;" value="Monitor Loan" vertex="1">
+          <mxGeometry relative="1" x="-0.3689" as="geometry">
+            <mxPoint as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="m6zx_nbsMuTeeZ7Z8bjs-25" edge="1" parent="1" source="m6zx_nbsMuTeeZ7Z8bjs-12" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;entryX=0.5;entryY=0;entryDx=0;entryDy=0;defaultLabelBackgroundColor=page;labelPadding=0 4;exitX=0;exitY=0.5;exitDx=0;exitDy=0;" target="uJXW1tVCpfuoi_l1NA4z-12">
+          <mxGeometry relative="1" x="0.3401" as="geometry" />
+        </mxCell>
+        <mxCell id="m6zx_nbsMuTeeZ7Z8bjs-26" connectable="0" parent="m6zx_nbsMuTeeZ7Z8bjs-25" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];inheritText=1;defaultLabelBackgroundColor=page;labelPadding=0 4;" value="Apply for loan" vertex="1">
+          <mxGeometry relative="1" x="0.24" y="-3" as="geometry">
+            <mxPoint as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="m6zx_nbsMuTeeZ7Z8bjs-12" parent="1" style="rhombus;whiteSpace=wrap;html=1;shapeInside=1;fillColor=#fff2cc;strokeColor=none;" value="Select Action ?" vertex="1">
+          <mxGeometry height="90" width="100" x="375" y="680" as="geometry" />
+        </mxCell>
+        <mxCell id="m6zx_nbsMuTeeZ7Z8bjs-40" edge="1" parent="1" source="m6zx_nbsMuTeeZ7Z8bjs-23" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;defaultLabelBackgroundColor=page;labelPadding=0 4;" target="uJXW1tVCpfuoi_l1NA4z-30">
+          <mxGeometry relative="1" x="0.0326" as="geometry">
+            <Array as="points">
+              <mxPoint x="860" y="1560" />
+              <mxPoint x="460" y="1560" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="m6zx_nbsMuTeeZ7Z8bjs-23" parent="1" style="whiteSpace=wrap;html=1;dashed=0;fillColor=#dae8fc;strokeColor=none;" value="View loan information" vertex="1">
+          <mxGeometry height="60" width="120" x="800" y="855" as="geometry" />
+        </mxCell>
+        <mxCell id="m6zx_nbsMuTeeZ7Z8bjs-37" edge="1" parent="1" source="m6zx_nbsMuTeeZ7Z8bjs-35" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;defaultLabelBackgroundColor=page;labelPadding=0 4;" target="uJXW1tVCpfuoi_l1NA4z-30">
+          <mxGeometry relative="1" x="0.0698" as="geometry">
+            <Array as="points">
+              <mxPoint x="440" y="1490" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="m6zx_nbsMuTeeZ7Z8bjs-35" parent="1" style="whiteSpace=wrap;html=1;fillColor=#dae8fc;strokeColor=none;" value="Send Approval Notification" vertex="1">
+          <mxGeometry height="60" width="120" x="555" y="1460" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>
