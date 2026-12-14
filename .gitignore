@@ -1,0 +1,16 @@
+# macOS
+.DS_Store
+
+# IDE and editors
+.idea/
+.vscode/
+
+# Environment and secrets
+.env
+.env.*
+!.env.example
+
+# Logs and temporary files
+*.log
+*.tmp
+*.bak
