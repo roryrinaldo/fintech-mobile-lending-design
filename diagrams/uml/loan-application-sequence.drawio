@@ -1,0 +1,190 @@
+<mxfile host="app.diagrams.net">
+  <diagram name="Page-1" id="Od4arQlD8vqZ57XLD7w-">
+    <mxGraphModel grid="1" page="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" pageScale="1" pageWidth="850" pageHeight="1100" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="-_71Ji1GwA7g7kXQpI10-1" parent="1" style="text;html=1;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;whiteSpace=wrap;fontSize=24;fontColor=#185b8c;fontStyle=1;" value="SD-02 — Loan Application Submission" vertex="1">
+          <mxGeometry height="35" width="1140" x="35" y="20" as="geometry" />
+        </mxCell>
+        <mxCell id="-_71Ji1GwA7g7kXQpI10-2" parent="1" style="text;html=1;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;whiteSpace=wrap;fontSize=13;fontColor=#52677b;fontStyle=0;" value="Mobile Lending Application | API-009–API-012 | SCR-06, SCR-07, SCR-08, SCR-09" vertex="1">
+          <mxGeometry height="24" width="1140" x="35" y="57" as="geometry" />
+        </mxCell>
+        <mxCell id="-_71Ji1GwA7g7kXQpI10-3" parent="1" style="rounded=0;html=1;fillColor=none;strokeColor=#8295a5;strokeWidth=1.3;" value="" vertex="1">
+          <mxGeometry height="327" width="1150" x="30" y="760" as="geometry" />
+        </mxCell>
+        <mxCell id="-_71Ji1GwA7g7kXQpI10-4" parent="1" style="rounded=0;html=1;fillColor=#e8f0f6;strokeColor=#8295a5;fontStyle=1;fontColor=#185b8c;fontSize=13;" value="alt" vertex="1">
+          <mxGeometry height="26" width="60" x="30" y="760" as="geometry" />
+        </mxCell>
+        <mxCell id="-_71Ji1GwA7g7kXQpI10-5" parent="1" style="text;html=1;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;whiteSpace=wrap;fontSize=13;fontColor=#263746;fontStyle=0;" value="[New request; eligible and valid]" vertex="1">
+          <mxGeometry height="24" width="750" x="99" y="760" as="geometry" />
+        </mxCell>
+        <mxCell id="-_71Ji1GwA7g7kXQpI10-6" edge="1" parent="1" style="html=1;endArrow=none;startArrow=none;dashed=1;dashPattern=5 4;strokeColor=#8295a5;strokeWidth=1.2;" value="">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="30" y="933" as="sourcePoint" />
+            <mxPoint x="1180" y="933" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="-_71Ji1GwA7g7kXQpI10-7" parent="1" style="text;html=1;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;whiteSpace=wrap;fontSize=13;fontColor=#263746;fontStyle=0;" value="[Existing key with identical parameters]" vertex="1">
+          <mxGeometry height="22" width="1050" x="40" y="936" as="geometry" />
+        </mxCell>
+        <mxCell id="-_71Ji1GwA7g7kXQpI10-8" edge="1" parent="1" style="html=1;endArrow=none;startArrow=none;dashed=1;dashPattern=5 4;strokeColor=#8295a5;strokeWidth=1.2;" value="">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="30" y="1004" as="sourcePoint" />
+            <mxPoint x="1180" y="1004" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="-_71Ji1GwA7g7kXQpI10-9" parent="1" style="text;html=1;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;whiteSpace=wrap;fontSize=13;fontColor=#263746;fontStyle=0;" value="[Conflict, invalid request or required service unavailable]" vertex="1">
+          <mxGeometry height="22" width="1050" x="40" y="1007" as="geometry" />
+        </mxCell>
+        <mxCell id="-_71Ji1GwA7g7kXQpI10-10" parent="1" style="rounded=1;arcSize=8;html=1;whiteSpace=wrap;align=center;verticalAlign=middle;fillColor=#185b8c;strokeColor=#185b8c;fontColor=#ffffff;fontSize=15;fontStyle=1;" value="Mobile App" vertex="1">
+          <mxGeometry height="52" width="224" x="48" y="96" as="geometry" />
+        </mxCell>
+        <mxCell id="-_71Ji1GwA7g7kXQpI10-11" edge="1" parent="1" style="html=1;endArrow=none;startArrow=none;dashed=1;dashPattern=5 5;strokeColor=#a5b5c3;strokeWidth=1;" value="">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="160" y="148" as="sourcePoint" />
+            <mxPoint x="160" y="1099" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="-_71Ji1GwA7g7kXQpI10-12" parent="1" style="rounded=1;arcSize=8;html=1;whiteSpace=wrap;align=center;verticalAlign=middle;fillColor=#185b8c;strokeColor=#185b8c;fontColor=#ffffff;fontSize=15;fontStyle=1;" value="Backend" vertex="1">
+          <mxGeometry height="52" width="224" x="348" y="96" as="geometry" />
+        </mxCell>
+        <mxCell id="-_71Ji1GwA7g7kXQpI10-13" edge="1" parent="1" style="html=1;endArrow=none;startArrow=none;dashed=1;dashPattern=5 5;strokeColor=#a5b5c3;strokeWidth=1;" value="">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="460" y="148" as="sourcePoint" />
+            <mxPoint x="460" y="1099" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="-_71Ji1GwA7g7kXQpI10-14" parent="1" style="rounded=1;arcSize=8;html=1;whiteSpace=wrap;align=center;verticalAlign=middle;fillColor=#185b8c;strokeColor=#185b8c;fontColor=#ffffff;fontSize=15;fontStyle=1;" value="Database" vertex="1">
+          <mxGeometry height="52" width="224" x="648" y="96" as="geometry" />
+        </mxCell>
+        <mxCell id="-_71Ji1GwA7g7kXQpI10-15" edge="1" parent="1" style="html=1;endArrow=none;startArrow=none;dashed=1;dashPattern=5 5;strokeColor=#a5b5c3;strokeWidth=1;" value="">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="760" y="148" as="sourcePoint" />
+            <mxPoint x="760" y="1099" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="-_71Ji1GwA7g7kXQpI10-16" parent="1" style="rounded=1;arcSize=8;html=1;whiteSpace=wrap;align=center;verticalAlign=middle;fillColor=#185b8c;strokeColor=#185b8c;fontColor=#ffffff;fontSize=15;fontStyle=1;" value="Lending Management&lt;br&gt;System" vertex="1">
+          <mxGeometry height="52" width="224" x="948" y="96" as="geometry" />
+        </mxCell>
+        <mxCell id="-_71Ji1GwA7g7kXQpI10-17" edge="1" parent="1" style="html=1;endArrow=none;startArrow=none;dashed=1;dashPattern=5 5;strokeColor=#a5b5c3;strokeWidth=1;" value="">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="1060" y="148" as="sourcePoint" />
+            <mxPoint x="1060" y="1099" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="-_71Ji1GwA7g7kXQpI10-18" edge="1" parent="1" style="html=1;rounded=0;strokeColor=#52677b;strokeWidth=1.5;endArrow=block;endFill=1;fontSize=13;fontColor=#263746;labelBackgroundColor=#ffffff;verticalAlign=bottom;align=center;" value="GET /loan-eligibility">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="160" y="188" as="sourcePoint" />
+            <mxPoint x="460" y="188" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="-_71Ji1GwA7g7kXQpI10-19" edge="1" parent="1" style="html=1;rounded=0;strokeColor=#52677b;strokeWidth=1.5;endArrow=block;endFill=1;fontSize=13;fontColor=#263746;labelBackgroundColor=#ffffff;verticalAlign=bottom;align=center;" value="Check ongoing applications">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="460" y="226" as="sourcePoint" />
+            <mxPoint x="760" y="226" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="-_71Ji1GwA7g7kXQpI10-20" edge="1" parent="1" style="html=1;rounded=0;strokeColor=#52677b;strokeWidth=1.5;endArrow=block;endFill=1;fontSize=13;fontColor=#263746;labelBackgroundColor=#ffffff;verticalAlign=bottom;align=center;" value="Retrieve current loan lifecycle">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="460" y="264" as="sourcePoint" />
+            <mxPoint x="1060" y="264" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="-_71Ji1GwA7g7kXQpI10-21" edge="1" parent="1" style="html=1;rounded=0;strokeColor=#52677b;strokeWidth=1.5;endArrow=open;endFill=0;dashed=1;dashPattern=5 4;fontSize=13;fontColor=#263746;labelBackgroundColor=#ffffff;verticalAlign=bottom;align=center;" value="200 OK — Eligibility result">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="460" y="302" as="sourcePoint" />
+            <mxPoint x="160" y="302" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="-_71Ji1GwA7g7kXQpI10-22" edge="1" parent="1" style="html=1;rounded=0;strokeColor=#52677b;strokeWidth=1.5;endArrow=block;endFill=1;fontSize=13;fontColor=#263746;labelBackgroundColor=#ffffff;verticalAlign=bottom;align=center;" value="&lt;span style=&quot;background-color: light-dark(rgb(255, 255, 255), rgb(18, 18, 18)); color: light-dark(rgb(38, 55, 70), rgb(180, 194, 207));&quot;&gt;[If eligible]&amp;nbsp;&lt;/span&gt;GET /loan-options">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="160" y="354" as="sourcePoint" />
+            <mxPoint x="460" y="354" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="-_71Ji1GwA7g7kXQpI10-23" edge="1" parent="1" style="html=1;rounded=0;strokeColor=#52677b;strokeWidth=1.5;endArrow=block;endFill=1;fontSize=13;fontColor=#263746;labelBackgroundColor=#ffffff;verticalAlign=bottom;align=center;" value="Retrieve lending options">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="460" y="392" as="sourcePoint" />
+            <mxPoint x="1060" y="392" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="-_71Ji1GwA7g7kXQpI10-24" edge="1" parent="1" style="html=1;rounded=0;strokeColor=#52677b;strokeWidth=1.5;endArrow=open;endFill=0;dashed=1;dashPattern=5 4;fontSize=13;fontColor=#263746;labelBackgroundColor=#ffffff;verticalAlign=bottom;align=center;" value="200 OK — Loan options">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="460" y="430" as="sourcePoint" />
+            <mxPoint x="160" y="430" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="-_71Ji1GwA7g7kXQpI10-25" edge="1" parent="1" style="html=1;rounded=0;strokeColor=#52677b;strokeWidth=1.5;endArrow=block;endFill=1;fontSize=13;fontColor=#263746;labelBackgroundColor=#ffffff;verticalAlign=bottom;align=center;" value="POST /loan-estimates">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="160" y="481" as="sourcePoint" />
+            <mxPoint x="460" y="481" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="-_71Ji1GwA7g7kXQpI10-26" edge="1" parent="1" style="html=1;rounded=0;strokeColor=#52677b;strokeWidth=1.5;endArrow=block;endFill=1;fontSize=13;fontColor=#263746;labelBackgroundColor=#ffffff;verticalAlign=bottom;align=center;" value="Retrieve pricing and installment estimate">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="460" y="519" as="sourcePoint" />
+            <mxPoint x="1060" y="519" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="-_71Ji1GwA7g7kXQpI10-27" edge="1" parent="1" style="html=1;rounded=0;strokeColor=#52677b;strokeWidth=1.5;endArrow=open;endFill=0;dashed=1;dashPattern=5 4;fontSize=13;fontColor=#263746;labelBackgroundColor=#ffffff;verticalAlign=bottom;align=center;" value="200 OK — Estimate and pricing reference">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="460" y="557" as="sourcePoint" />
+            <mxPoint x="160" y="557" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="-_71Ji1GwA7g7kXQpI10-28" edge="1" parent="1" style="html=1;rounded=0;strokeColor=#52677b;strokeWidth=1.5;endArrow=block;endFill=1;fontSize=13;fontColor=#263746;labelBackgroundColor=#ffffff;verticalAlign=bottom;align=center;" value="POST /loan-applications&lt;br&gt;(Idempotency-Key)">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="160" y="623" as="sourcePoint" />
+            <mxPoint x="460" y="623" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="-_71Ji1GwA7g7kXQpI10-29" edge="1" parent="1" style="html=1;rounded=0;strokeColor=#52677b;strokeWidth=1.5;endArrow=block;endFill=1;fontSize=13;fontColor=#263746;labelBackgroundColor=#ffffff;verticalAlign=bottom;align=center;" value="Check existing idempotency key">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="460" y="663" as="sourcePoint" />
+            <mxPoint x="760" y="663" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="-_71Ji1GwA7g7kXQpI10-30" edge="1" parent="1" style="html=1;rounded=0;strokeColor=#52677b;strokeWidth=1.5;endArrow=block;endFill=1;fontSize=13;fontColor=#263746;labelBackgroundColor=#ffffff;verticalAlign=bottom;align=center;" value="[New key only] Revalidate eligibility and pricing">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="460" y="715" as="sourcePoint" />
+            <mxPoint x="1060" y="715" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="-_71Ji1GwA7g7kXQpI10-31" edge="1" parent="1" style="html=1;rounded=0;strokeColor=#52677b;strokeWidth=1.5;endArrow=block;endFill=1;fontSize=13;fontColor=#263746;labelBackgroundColor=#ffffff;verticalAlign=bottom;align=center;" value="Atomically recheck local eligibility&lt;br&gt;and persist PROCESSING application">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="460" y="816" as="sourcePoint" />
+            <mxPoint x="760" y="816" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="-_71Ji1GwA7g7kXQpI10-32" edge="1" parent="1" style="html=1;rounded=0;strokeColor=#52677b;strokeWidth=1.5;endArrow=open;endFill=0;dashed=1;dashPattern=5 4;fontSize=13;fontColor=#263746;labelBackgroundColor=#ffffff;verticalAlign=bottom;align=center;" value="202 Accepted — Application ID">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="460" y="859" as="sourcePoint" />
+            <mxPoint x="160" y="859" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="-_71Ji1GwA7g7kXQpI10-33" edge="1" parent="1" style="html=1;rounded=0;strokeColor=#52677b;strokeWidth=1.5;endArrow=block;endFill=1;fontSize=13;fontColor=#263746;labelBackgroundColor=#ffffff;verticalAlign=bottom;align=center;" value="Submit / reconcile using stable application ID">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="460" y="904" as="sourcePoint" />
+            <mxPoint x="1060" y="904" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="-_71Ji1GwA7g7kXQpI10-34" edge="1" parent="1" style="html=1;rounded=0;strokeColor=#52677b;strokeWidth=1.5;endArrow=open;endFill=0;dashed=1;dashPattern=5 4;fontSize=13;fontColor=#263746;labelBackgroundColor=#ffffff;verticalAlign=bottom;align=center;" value="200 OK — Existing application">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="460" y="982" as="sourcePoint" />
+            <mxPoint x="160" y="982" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="-_71Ji1GwA7g7kXQpI10-35" edge="1" parent="1" style="html=1;rounded=0;strokeColor=#52677b;strokeWidth=1.5;endArrow=open;endFill=0;dashed=1;dashPattern=5 4;fontSize=13;fontColor=#263746;labelBackgroundColor=#ffffff;verticalAlign=bottom;align=center;" value="409 / 422 / 503 — Error response">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="460" y="1054" as="sourcePoint" />
+            <mxPoint x="160" y="1054" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="-_71Ji1GwA7g7kXQpI10-36" parent="1" style="rounded=1;arcSize=8;html=1;whiteSpace=wrap;align=left;verticalAlign=middle;spacingLeft=10;fillColor=#f3f6f9;strokeColor=#c5d0da;fontColor=#43576a;fontSize=13;" value="Proceed to loan options only if eligible. Backend validates parameters, pricing, session and ownership.&lt;br&gt;Internal return messages are omitted. Accepted applications remain PROCESSING; external failures are reconciled." vertex="1">
+          <mxGeometry height="53" width="1140" x="35" y="1114" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>

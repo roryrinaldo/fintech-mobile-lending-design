@@ -1,0 +1,145 @@
+<mxfile host="app.diagrams.net">
+  <diagram name="Page-1" id="Od4arQlD8vqZ57XLD7w-">
+    <mxGraphModel grid="1" page="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" pageScale="1" pageWidth="850" pageHeight="1100" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="wmuXQnbJ63NWzKs44pd5-1" parent="1" style="text;html=1;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;whiteSpace=wrap;fontSize=24;fontColor=#185b8c;fontStyle=1;" value="SD-03 — Loan Decision and Notification" vertex="1">
+          <mxGeometry height="35" width="1340" x="15" y="20" as="geometry" />
+        </mxCell>
+        <mxCell id="wmuXQnbJ63NWzKs44pd5-2" parent="1" style="text;html=1;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;whiteSpace=wrap;fontSize=13;fontColor=#52677b;fontStyle=0;" value="Mobile Lending Application | Internal integration, API-014 | SCR-09" vertex="1">
+          <mxGeometry height="24" width="1340" x="15" y="57" as="geometry" />
+        </mxCell>
+        <mxCell id="wmuXQnbJ63NWzKs44pd5-3" parent="1" style="rounded=0;html=1;fillColor=none;strokeColor=#8295a5;strokeWidth=1.3;" value="" vertex="1">
+          <mxGeometry height="235" width="1350" x="10" y="349" as="geometry" />
+        </mxCell>
+        <mxCell id="wmuXQnbJ63NWzKs44pd5-4" parent="1" style="rounded=0;html=1;fillColor=#e8f0f6;strokeColor=#8295a5;fontStyle=1;fontColor=#185b8c;fontSize=13;" value="opt" vertex="1">
+          <mxGeometry height="26" width="60" x="10" y="349" as="geometry" />
+        </mxCell>
+        <mxCell id="wmuXQnbJ63NWzKs44pd5-5" parent="1" style="text;html=1;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;whiteSpace=wrap;fontSize=13;fontColor=#263746;fontStyle=0;" value="[New approval — asynchronous notification processing]" vertex="1">
+          <mxGeometry height="24" width="1000" x="77" y="349" as="geometry" />
+        </mxCell>
+        <mxCell id="wmuXQnbJ63NWzKs44pd5-6" parent="1" style="rounded=1;arcSize=8;html=1;whiteSpace=wrap;align=center;verticalAlign=middle;fillColor=#185b8c;strokeColor=#185b8c;fontColor=#ffffff;fontSize=15;fontStyle=1;" value="Mobile App" vertex="1">
+          <mxGeometry height="52" width="224" x="13" y="96" as="geometry" />
+        </mxCell>
+        <mxCell id="wmuXQnbJ63NWzKs44pd5-7" edge="1" parent="1" style="html=1;endArrow=none;startArrow=none;dashed=1;dashPattern=5 5;strokeColor=#a5b5c3;strokeWidth=1;" value="">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="125" y="148" as="sourcePoint" />
+            <mxPoint x="125" y="767" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="wmuXQnbJ63NWzKs44pd5-8" parent="1" style="rounded=1;arcSize=8;html=1;whiteSpace=wrap;align=center;verticalAlign=middle;fillColor=#185b8c;strokeColor=#185b8c;fontColor=#ffffff;fontSize=15;fontStyle=1;" value="Backend" vertex="1">
+          <mxGeometry height="52" width="224" x="293" y="96" as="geometry" />
+        </mxCell>
+        <mxCell id="wmuXQnbJ63NWzKs44pd5-9" edge="1" parent="1" style="html=1;endArrow=none;startArrow=none;dashed=1;dashPattern=5 5;strokeColor=#a5b5c3;strokeWidth=1;" value="">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="405" y="148" as="sourcePoint" />
+            <mxPoint x="405" y="767" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="wmuXQnbJ63NWzKs44pd5-10" parent="1" style="rounded=1;arcSize=8;html=1;whiteSpace=wrap;align=center;verticalAlign=middle;fillColor=#185b8c;strokeColor=#185b8c;fontColor=#ffffff;fontSize=15;fontStyle=1;" value="Database" vertex="1">
+          <mxGeometry height="52" width="224" x="573" y="96" as="geometry" />
+        </mxCell>
+        <mxCell id="wmuXQnbJ63NWzKs44pd5-11" edge="1" parent="1" style="html=1;endArrow=none;startArrow=none;dashed=1;dashPattern=5 5;strokeColor=#a5b5c3;strokeWidth=1;" value="">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="685" y="148" as="sourcePoint" />
+            <mxPoint x="685" y="767" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="wmuXQnbJ63NWzKs44pd5-12" parent="1" style="rounded=1;arcSize=8;html=1;whiteSpace=wrap;align=center;verticalAlign=middle;fillColor=#185b8c;strokeColor=#185b8c;fontColor=#ffffff;fontSize=15;fontStyle=1;" value="Lending Management&lt;br&gt;System" vertex="1">
+          <mxGeometry height="52" width="224" x="853" y="96" as="geometry" />
+        </mxCell>
+        <mxCell id="wmuXQnbJ63NWzKs44pd5-13" edge="1" parent="1" style="html=1;endArrow=none;startArrow=none;dashed=1;dashPattern=5 5;strokeColor=#a5b5c3;strokeWidth=1;" value="">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="965" y="148" as="sourcePoint" />
+            <mxPoint x="965" y="767" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="wmuXQnbJ63NWzKs44pd5-14" parent="1" style="rounded=1;arcSize=8;html=1;whiteSpace=wrap;align=center;verticalAlign=middle;fillColor=#185b8c;strokeColor=#185b8c;fontColor=#ffffff;fontSize=15;fontStyle=1;" value="Email &amp; SMS&lt;br&gt;Provider" vertex="1">
+          <mxGeometry height="52" width="224" x="1133" y="96" as="geometry" />
+        </mxCell>
+        <mxCell id="wmuXQnbJ63NWzKs44pd5-15" edge="1" parent="1" style="html=1;endArrow=none;startArrow=none;dashed=1;dashPattern=5 5;strokeColor=#a5b5c3;strokeWidth=1;" value="">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="1245" y="148" as="sourcePoint" />
+            <mxPoint x="1245" y="767" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="wmuXQnbJ63NWzKs44pd5-16" edge="1" parent="1" style="html=1;rounded=0;strokeColor=#52677b;strokeWidth=1.5;endArrow=block;endFill=1;dashed=0;dashPattern=5 4;fontSize=13;fontColor=#263746;labelBackgroundColor=#ffffff;verticalAlign=bottom;align=center;" value="Retrieve application decision (via adapter)">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="405" y="187" as="sourcePoint" />
+            <mxPoint x="965" y="187" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="wmuXQnbJ63NWzKs44pd5-17" edge="1" parent="1" style="html=1;rounded=0;strokeColor=#52677b;strokeWidth=1.5;endArrow=open;endFill=0;dashed=1;dashPattern=5 4;fontSize=13;fontColor=#263746;labelBackgroundColor=#ffffff;verticalAlign=bottom;align=center;" value="Confirmed decision: APPROVED / REJECTED">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="965" y="225" as="sourcePoint" />
+            <mxPoint x="405" y="225" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="wmuXQnbJ63NWzKs44pd5-18" edge="1" parent="1" style="html=1;rounded=0;strokeColor=#52677b;strokeWidth=1.5;endArrow=block;endFill=1;dashed=0;dashPattern=5 4;fontSize=13;fontColor=#263746;labelBackgroundColor=#ffffff;verticalAlign=bottom;align=center;" value="Persist decision; if approved, create&lt;br&gt;email and SMS jobs in same transaction">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="405" y="274" as="sourcePoint" />
+            <mxPoint x="685" y="274" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="wmuXQnbJ63NWzKs44pd5-19" edge="1" parent="1" style="html=1;rounded=0;strokeColor=#52677b;strokeWidth=1.5;endArrow=open;endFill=0;dashed=1;dashPattern=5 4;fontSize=13;fontColor=#263746;labelBackgroundColor=#ffffff;verticalAlign=bottom;align=center;" value="Decision committed">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="685" y="314" as="sourcePoint" />
+            <mxPoint x="405" y="314" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="wmuXQnbJ63NWzKs44pd5-20" edge="1" parent="1" style="html=1;rounded=0;strokeColor=#52677b;strokeWidth=1.5;endArrow=block;endFill=1;dashed=0;dashPattern=5 4;fontSize=13;fontColor=#263746;labelBackgroundColor=#ffffff;verticalAlign=bottom;align=center;" value="Read pending approval jobs">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="405" y="404" as="sourcePoint" />
+            <mxPoint x="685" y="404" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="wmuXQnbJ63NWzKs44pd5-21" edge="1" parent="1" style="html=1;rounded=0;strokeColor=#52677b;strokeWidth=1.5;endArrow=block;endFill=1;dashed=0;dashPattern=5 4;fontSize=13;fontColor=#263746;labelBackgroundColor=#ffffff;verticalAlign=bottom;align=center;" value="Request approval notification delivery (EMAIL and SMS)">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="405" y="452" as="sourcePoint" />
+            <mxPoint x="1245" y="452" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="wmuXQnbJ63NWzKs44pd5-22" edge="1" parent="1" style="html=1;rounded=0;strokeColor=#52677b;strokeWidth=1.5;endArrow=open;endFill=0;dashed=1;dashPattern=5 4;fontSize=13;fontColor=#263746;labelBackgroundColor=#ffffff;verticalAlign=bottom;align=center;" value="Delivery results">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="1245" y="497" as="sourcePoint" />
+            <mxPoint x="405" y="497" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="wmuXQnbJ63NWzKs44pd5-23" edge="1" parent="1" style="html=1;rounded=0;strokeColor=#52677b;strokeWidth=1.5;endArrow=block;endFill=1;dashed=0;dashPattern=5 4;fontSize=13;fontColor=#263746;labelBackgroundColor=#ffffff;verticalAlign=bottom;align=center;" value="Update job status / schedule retry">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="405" y="551" as="sourcePoint" />
+            <mxPoint x="685" y="551" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="wmuXQnbJ63NWzKs44pd5-24" edge="1" parent="1" style="html=1;rounded=0;strokeColor=#52677b;strokeWidth=1.5;endArrow=block;endFill=1;dashed=0;dashPattern=5 4;fontSize=13;fontColor=#263746;labelBackgroundColor=#ffffff;verticalAlign=bottom;align=center;" value="GET /loan-applications/{id}">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="125" y="629" as="sourcePoint" />
+            <mxPoint x="405" y="629" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="wmuXQnbJ63NWzKs44pd5-25" edge="1" parent="1" style="html=1;rounded=0;strokeColor=#52677b;strokeWidth=1.5;endArrow=block;endFill=1;dashed=0;dashPattern=5 4;fontSize=13;fontColor=#263746;labelBackgroundColor=#ffffff;verticalAlign=bottom;align=center;" value="Read application status">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="405" y="671" as="sourcePoint" />
+            <mxPoint x="685" y="671" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="wmuXQnbJ63NWzKs44pd5-26" edge="1" parent="1" style="html=1;rounded=0;strokeColor=#52677b;strokeWidth=1.5;endArrow=open;endFill=0;dashed=1;dashPattern=5 4;fontSize=13;fontColor=#263746;labelBackgroundColor=#ffffff;verticalAlign=bottom;align=center;" value="Application details and status">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="685" y="711" as="sourcePoint" />
+            <mxPoint x="405" y="711" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="wmuXQnbJ63NWzKs44pd5-27" edge="1" parent="1" style="html=1;rounded=0;strokeColor=#52677b;strokeWidth=1.5;endArrow=open;endFill=0;dashed=1;dashPattern=5 4;fontSize=13;fontColor=#263746;labelBackgroundColor=#ffffff;verticalAlign=bottom;align=center;" value="200 OK — Application status">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="405" y="751" as="sourcePoint" />
+            <mxPoint x="125" y="751" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="wmuXQnbJ63NWzKs44pd5-28" parent="1" style="rounded=1;arcSize=8;html=1;whiteSpace=wrap;align=left;verticalAlign=middle;spacingLeft=12;fillColor=#f3f6f9;strokeColor=#c6d2dd;fontColor=#52677b;fontSize=13;" value="Decision retrieval illustrates a proposed synchronization flow; the external contract is unconfirmed.&lt;br&gt;Duplicate decisions must not create duplicate jobs. Notification retries do not affect approval. Status retrieval is independent of delivery." vertex="1">
+          <mxGeometry height="52" width="1350" x="10" y="784" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>

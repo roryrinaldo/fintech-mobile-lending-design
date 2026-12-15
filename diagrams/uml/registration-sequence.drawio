@@ -1,0 +1,154 @@
+<mxfile host="app.diagrams.net">
+  <diagram name="Page-1" id="Od4arQlD8vqZ57XLD7w-">
+    <mxGraphModel grid="1" page="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" pageScale="1" pageWidth="850" pageHeight="1100" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="aKGc0S2M7NscVdwzZFaP-95" parent="1" style="text;html=1;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;whiteSpace=wrap;fontSize=23;fontStyle=1;fontColor=#185b8c;" value="SD-01 — Registration and Account Verification" vertex="1">
+          <mxGeometry height="32" width="1030" x="15" y="20" as="geometry" />
+        </mxCell>
+        <mxCell id="aKGc0S2M7NscVdwzZFaP-96" parent="1" style="text;html=1;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;whiteSpace=wrap;fontSize=13;fontColor=#52677b;" value="Mobile Lending Application | API-001–API-004 | SCR-02, SCR-03" vertex="1">
+          <mxGeometry height="24" width="1030" x="15" y="53" as="geometry" />
+        </mxCell>
+        <mxCell id="aKGc0S2M7NscVdwzZFaP-97" parent="1" style="rounded=0;html=1;fillColor=none;strokeColor=#8295a5;strokeWidth=1.3;" value="" vertex="1">
+          <mxGeometry height="360" width="1040" x="10" y="374" as="geometry" />
+        </mxCell>
+        <mxCell id="aKGc0S2M7NscVdwzZFaP-98" parent="1" style="rounded=0;html=1;fillColor=#e8f0f6;strokeColor=#8295a5;fontStyle=1;fontColor=#185b8c;fontSize=13;" value="loop" vertex="1">
+          <mxGeometry height="28" width="66" x="10" y="374" as="geometry" />
+        </mxCell>
+        <mxCell id="aKGc0S2M7NscVdwzZFaP-99" parent="1" style="text;html=1;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;whiteSpace=wrap;fontSize=13;" value="[For each unverified channel: EMAIL / SMS]" vertex="1">
+          <mxGeometry height="26" width="700" x="84" y="375" as="geometry" />
+        </mxCell>
+        <mxCell id="aKGc0S2M7NscVdwzZFaP-100" parent="1" style="rounded=1;arcSize=8;html=1;whiteSpace=wrap;align=center;verticalAlign=middle;fillColor=#185b8c;strokeColor=#185b8c;fontColor=#ffffff;fontSize=15;fontStyle=1;" value="Mobile App" vertex="1">
+          <mxGeometry height="52" width="200" x="35" y="92" as="geometry" />
+        </mxCell>
+        <mxCell id="aKGc0S2M7NscVdwzZFaP-101" edge="1" parent="1" style="html=1;endArrow=none;startArrow=none;dashed=1;dashPattern=5 5;strokeColor=#a5b5c3;strokeWidth=1;" value="">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="135" y="144" as="sourcePoint" />
+            <mxPoint x="135" y="900" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="aKGc0S2M7NscVdwzZFaP-102" parent="1" style="rounded=1;arcSize=8;html=1;whiteSpace=wrap;align=center;verticalAlign=middle;fillColor=#185b8c;strokeColor=#185b8c;fontColor=#ffffff;fontSize=15;fontStyle=1;" value="Backend" vertex="1">
+          <mxGeometry height="52" width="200" x="310" y="92" as="geometry" />
+        </mxCell>
+        <mxCell id="aKGc0S2M7NscVdwzZFaP-103" edge="1" parent="1" style="html=1;endArrow=none;startArrow=none;dashed=1;dashPattern=5 5;strokeColor=#a5b5c3;strokeWidth=1;" value="">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="410" y="144" as="sourcePoint" />
+            <mxPoint x="410" y="900" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="aKGc0S2M7NscVdwzZFaP-104" parent="1" style="rounded=1;arcSize=8;html=1;whiteSpace=wrap;align=center;verticalAlign=middle;fillColor=#185b8c;strokeColor=#185b8c;fontColor=#ffffff;fontSize=15;fontStyle=1;" value="Database" vertex="1">
+          <mxGeometry height="52" width="200" x="560" y="92" as="geometry" />
+        </mxCell>
+        <mxCell id="aKGc0S2M7NscVdwzZFaP-105" edge="1" parent="1" style="html=1;endArrow=none;startArrow=none;dashed=1;dashPattern=5 5;strokeColor=#a5b5c3;strokeWidth=1;" value="">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="660" y="144" as="sourcePoint" />
+            <mxPoint x="660" y="900" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="aKGc0S2M7NscVdwzZFaP-106" parent="1" style="rounded=1;arcSize=8;html=1;whiteSpace=wrap;align=center;verticalAlign=middle;fillColor=#185b8c;strokeColor=#185b8c;fontColor=#ffffff;fontSize=15;fontStyle=1;" value="Email &amp;amp; SMS&lt;br&gt;Provider" vertex="1">
+          <mxGeometry height="52" width="200" x="815" y="92" as="geometry" />
+        </mxCell>
+        <mxCell id="aKGc0S2M7NscVdwzZFaP-107" edge="1" parent="1" style="html=1;endArrow=none;startArrow=none;dashed=1;dashPattern=5 5;strokeColor=#a5b5c3;strokeWidth=1;" value="">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="915" y="144" as="sourcePoint" />
+            <mxPoint x="915" y="875" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="aKGc0S2M7NscVdwzZFaP-108" edge="1" parent="1" style="html=1;rounded=0;strokeColor=#52677b;strokeWidth=1.5;endArrow=block;endFill=1;fontSize=13;fontColor=#263746;labelBackgroundColor=#ffffff;verticalAlign=bottom;align=center;" value="POST /registrations">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="135" y="185" as="sourcePoint" />
+            <mxPoint x="410" y="185" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="aKGc0S2M7NscVdwzZFaP-109" edge="1" parent="1" style="html=1;rounded=0;strokeColor=#52677b;strokeWidth=1.5;endArrow=block;endFill=1;fontSize=13;fontColor=#263746;labelBackgroundColor=#ffffff;verticalAlign=bottom;align=center;" value="Create PENDING account&lt;br&gt;and document metadata">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="410" y="245" as="sourcePoint" />
+            <mxPoint x="660" y="245" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="aKGc0S2M7NscVdwzZFaP-110" edge="1" parent="1" style="html=1;rounded=0;strokeColor=#52677b;strokeWidth=1.5;endArrow=open;endFill=0;dashed=1;dashPattern=5 4;fontSize=13;fontColor=#263746;labelBackgroundColor=#ffffff;verticalAlign=bottom;align=center;" value="Account created">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="660" y="295" as="sourcePoint" />
+            <mxPoint x="410" y="295" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="aKGc0S2M7NscVdwzZFaP-111" edge="1" parent="1" style="html=1;rounded=0;strokeColor=#52677b;strokeWidth=1.5;endArrow=open;endFill=0;dashed=1;dashPattern=5 4;fontSize=13;fontColor=#263746;labelBackgroundColor=#ffffff;verticalAlign=bottom;align=center;" value="201 Created&lt;br&gt;Registration token">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="410" y="342" as="sourcePoint" />
+            <mxPoint x="135" y="342" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="aKGc0S2M7NscVdwzZFaP-112" edge="1" parent="1" style="html=1;rounded=0;strokeColor=#52677b;strokeWidth=1.5;endArrow=block;endFill=1;fontSize=13;fontColor=#263746;labelBackgroundColor=#ffffff;verticalAlign=bottom;align=center;" value="POST /registrations/otp">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="135" y="433" as="sourcePoint" />
+            <mxPoint x="410" y="433" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="aKGc0S2M7NscVdwzZFaP-113" edge="1" parent="1" style="html=1;rounded=0;strokeColor=#52677b;strokeWidth=1.5;endArrow=block;endFill=1;fontSize=13;fontColor=#263746;labelBackgroundColor=#ffffff;verticalAlign=bottom;align=center;" value="Store OTP challenge">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="410" y="478" as="sourcePoint" />
+            <mxPoint x="660" y="478" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="aKGc0S2M7NscVdwzZFaP-114" edge="1" parent="1" style="html=1;rounded=0;strokeColor=#52677b;strokeWidth=1.5;endArrow=block;endFill=1;fontSize=13;fontColor=#263746;labelBackgroundColor=#ffffff;verticalAlign=bottom;align=center;" value="Request OTP delivery">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="410" y="522" as="sourcePoint" />
+            <mxPoint x="915" y="522" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="aKGc0S2M7NscVdwzZFaP-115" edge="1" parent="1" style="html=1;rounded=0;strokeColor=#52677b;strokeWidth=1.5;endArrow=open;endFill=0;dashed=1;dashPattern=5 4;fontSize=13;fontColor=#263746;labelBackgroundColor=#ffffff;verticalAlign=bottom;align=center;" value="202 Accepted">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="410" y="565" as="sourcePoint" />
+            <mxPoint x="135" y="565" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="aKGc0S2M7NscVdwzZFaP-116" edge="1" parent="1" style="html=1;rounded=0;strokeColor=#52677b;strokeWidth=1.5;endArrow=block;endFill=1;fontSize=13;fontColor=#263746;labelBackgroundColor=#ffffff;verticalAlign=bottom;align=center;" value="POST /registrations/verify">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="135" y="611" as="sourcePoint" />
+            <mxPoint x="410" y="611" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="aKGc0S2M7NscVdwzZFaP-117" edge="1" parent="1" style="html=1;rounded=0;strokeColor=#52677b;strokeWidth=1.5;endArrow=block;endFill=1;fontSize=13;fontColor=#263746;labelBackgroundColor=#ffffff;verticalAlign=bottom;align=center;" value="Read challenge; consume OTP&lt;br&gt;and update account state if valid">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="410" y="662" as="sourcePoint" />
+            <mxPoint x="660" y="662" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="aKGc0S2M7NscVdwzZFaP-118" edge="1" parent="1" style="html=1;rounded=0;strokeColor=#52677b;strokeWidth=1.5;endArrow=open;endFill=0;dashed=1;dashPattern=5 4;fontSize=13;fontColor=#263746;labelBackgroundColor=#ffffff;verticalAlign=bottom;align=center;" value="200 OK — Verification status">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="410" y="710" as="sourcePoint" />
+            <mxPoint x="135" y="710" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="aKGc0S2M7NscVdwzZFaP-119" edge="1" parent="1" style="html=1;rounded=0;strokeColor=#52677b;strokeWidth=1.5;endArrow=block;endFill=1;fontSize=13;fontColor=#263746;labelBackgroundColor=#ffffff;verticalAlign=bottom;align=center;" value="GET /registrations/me">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="135" y="780" as="sourcePoint" />
+            <mxPoint x="410" y="780" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="aKGc0S2M7NscVdwzZFaP-120" edge="1" parent="1" style="html=1;rounded=0;strokeColor=#52677b;strokeWidth=1.5;endArrow=open;endFill=0;dashed=1;dashPattern=5 4;fontSize=13;fontColor=#263746;labelBackgroundColor=#ffffff;verticalAlign=bottom;align=center;" value="200 OK — Account status">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="410" y="890" as="sourcePoint" />
+            <mxPoint x="135" y="890" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="aKGc0S2M7NscVdwzZFaP-121" parent="1" style="rounded=1;arcSize=8;html=1;whiteSpace=wrap;align=left;verticalAlign=middle;spacingLeft=12;spacingRight=12;fillColor=#f2f5f8;strokeColor=#c5d0d9;fontColor=#52677b;fontSize=13;" value="Backend handles input validation, identity document storage and identity verification. Activate only after both contacts are verified and applicable identity prerequisites are met. Error handling follows the API Specification." vertex="1">
+          <mxGeometry height="58" width="1035" x="15" y="920" as="geometry" />
+        </mxCell>
+        <mxCell id="aKGc0S2M7NscVdwzZFaP-122" edge="1" parent="1" style="html=1;rounded=0;strokeColor=#52677b;strokeWidth=1.5;endArrow=block;endFill=1;fontSize=13;fontColor=#263746;labelBackgroundColor=#ffffff;verticalAlign=bottom;align=center;" value="READ account status">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="410" y="820" as="sourcePoint" />
+            <mxPoint x="660" y="820" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="aKGc0S2M7NscVdwzZFaP-123" edge="1" parent="1" style="html=1;rounded=0;strokeColor=#52677b;strokeWidth=1.5;endArrow=open;endFill=0;dashed=1;dashPattern=5 4;fontSize=13;fontColor=#263746;labelBackgroundColor=#ffffff;verticalAlign=bottom;align=center;" value="Account status">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="656.25" y="850" as="sourcePoint" />
+            <mxPoint x="408.75" y="850" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>
