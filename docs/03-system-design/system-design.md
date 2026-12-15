@@ -48,18 +48,20 @@ The Screen Flow Diagram illustrates navigation between application screens, incl
 
 | Flow | Screen Sequence | Navigation Condition |
 |---|---|---|
-| Registration | SCR-01 → SCR-02 → SCR-03 → SCR-01 | Registration data is valid and both contact channels are verified; registration prerequisites must be satisfied. |
-| Authentication | SCR-01 → SCR-06 | Authentication succeeds. |
+| Registration | SCR-01 → SCR-02 → SCR-03 → SCR-01 | Registration data is valid, both contact channels are verified, and registration prerequisites are satisfied. |
+| Resume Registration | SCR-01 → SCR-03 → SCR-01 | Password authentication succeeds for a pending account. The user resumes verification until registration is completed. |
+| Authentication | SCR-01 → SCR-06 | Authentication succeeds for an active account. |
 | Password Recovery | SCR-01 → SCR-04 → SCR-05 → SCR-01 | Valid recovery credentials are presented and the password is successfully reset. |
-| Loan Application | SCR-06 → SCR-07 → SCR-08 → SCR-09 | Eligibility is established, loan parameters are valid, and submission is accepted. |
+| Loan Application | SCR-06 → SCR-07 → SCR-08 → SCR-09 | Eligibility is established, loan parameters are valid, and submission is successful. |
 | Application Status | SCR-06 → SCR-09 | The user selects application status monitoring. |
 | Loan Monitoring | SCR-06 → SCR-10 → SCR-11 | The user accesses loan information and available monthly installments. |
-| Biometric Settings | SCR-06 → SCR-12 | The user accesses account settings; enabling biometrics requires a supported device and successful password-based authentication. |
+| Biometric Settings | SCR-06 → SCR-12 | The user accesses account settings. Enabling biometrics requires a supported device and successful password-based authentication. |
 
 ### 2.3 Navigation Rules
 
 - Protected screens require an authenticated session. Session expiry returns the user to Login.
 - Registration is completed only after both contact channels are verified and applicable registration prerequisites are satisfied.
+- Users with pending registrations are redirected to Contact Verification after successful password authentication to resume the registration process.
 - Loan eligibility is checked before entering the application flow and revalidated by the backend at submission.
 - Ineligible users or users whose eligibility cannot be established receive appropriate feedback and cannot proceed with submission.
 - Successful submission navigates to Loan Application Status and displays confirmation of receipt, not loan approval or disbursement.
@@ -109,10 +111,15 @@ The data model supports account management, identity document submission, contac
 | users | UNIQUE (nik) | Prevents duplicate registered identities. |
 | users | UNIQUE (email) | Prevents duplicate registered email addresses. |
 | users | UNIQUE (phone_number) | Prevents duplicate registered phone numbers. |
+| users | UNIQUE (external_customer_id) | Prevents duplicate external customer references when assigned. |
 | identity_documents | UNIQUE (user_id, document_type) | Maintains one current document per document type for each user. |
 | auth_sessions | UNIQUE (token_digest) | Ensures unique session credentials. |
+| loan_applications | UNIQUE (external_application_id) | Prevents duplicate external application references when assigned. |
 | loan_applications | UNIQUE (user_id, idempotency_key) | Prevents duplicate processing of the same submission request. |
 | notification_jobs | UNIQUE (loan_application_id, channel) | Prevents duplicate approval notification jobs for the same channel. |
+
+External identifiers are nullable until assigned by the external system.
+Uniqueness applies to non-null external identifiers.
 
 The following additional data integrity rules apply:
 

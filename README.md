@@ -1,53 +1,92 @@
-# Fintech Loan Mobile Application – Solution Design
+# Fintech Mobile Lending Application – Solution Design
 
 ## Overview
 
 This repository contains the proposed solution design and technical
-documentation for a mobile-based online lending application.
+documentation for PT XYZ's mobile-based online lending application.
 
-The project covers system architecture, business and functional analysis,
-data modeling, API specifications, and mobile application screen behavior.
+The project was prepared as a technical assessment for the Solution
+Analyst position, covering requirement analysis, system architecture,
+data modeling, API design, and mobile application screen behavior.
 
 ## Project Scope
 
 The proposed application supports the following capabilities:
 
-- User registration and identity information management.
-- Authentication using password and device biometric authentication.
-- Loan application submission and status tracking.
-- Loan eligibility and application validation.
-- Loan balance and monthly installment information.
-- Application decision notification through email and phone.
-- Loan repayment tracking.
+- User registration and identity document submission.
+- Email and phone number verification.
+- Password-based and device biometric authentication.
+- Loan eligibility validation.
+- Loan application submission and status monitoring.
+- Outstanding loan balance and monthly installment monitoring.
+- Loan approval notifications through email and SMS.
 
-## Documentation Structure
+The maximum loan amount is IDR 12,000,000, with a maximum tenor
+of 12 months.
 
-| Directory | Description |
+Loan disbursement, repayment execution, credit scoring, and internal
+lending decision mechanisms are outside the detailed design scope.
+
+## Documentation
+
+| No. | Document | Description |
+|---|---|---|
+| 1 | [Requirement Analysis](docs/01-requirement-analysis/requirement-analysis.md) | Functional and non-functional requirements, business rules, and design assumptions. |
+| 2 | [High-Level Design Architecture](docs/02-architecture/high-level-architecture.md) | Architecture decisions, system context, component responsibilities, and security considerations. |
+| 3 | [System Design](docs/03-system-design/system-design.md) | Screen flow, entity relationships, and data integrity constraints. |
+| 4 | [API Design](docs/04-api-design/api-design.md) | API inventory, specifications, validation, error handling, and integration design. |
+| 5 | [Screen Behavior](docs/05-screen-design/screen-behavior.md) | Screen components, user interactions, system responses, and navigation behavior. |
+
+## Design Diagrams
+
+| Diagram | Preview | Editable Source |
+|---|---|---|
+| Use Case Diagram | [SVG](diagrams/uml/use-case-diagram.svg) | [Draw.io](diagrams/uml/use-case-diagram.drawio) |
+| High-Level Business Process | [SVG](diagrams/process-flow/high-level-business-process.svg) | [Draw.io](diagrams/process-flow/high-level-business-process.drawio) |
+| System Context Diagram | [SVG](diagrams/architecture/system-context-diagram.svg) | [Draw.io](diagrams/architecture/system-context-diagram.drawio) |
+| High-Level Architecture Diagram | [SVG](diagrams/architecture/high-level-architecture.svg) | [Draw.io](diagrams/architecture/high-level-architecture.drawio) |
+| Screen Flow Diagram | [SVG](diagrams/process-flow/screen-flow-diagram.svg) | [Draw.io](diagrams/process-flow/screen-flow-diagram.drawio) |
+| Entity Relationship Diagram | [SVG](diagrams/data-model/entity-relationship-diagram.svg) | [Draw.io](diagrams/data-model/entity-relationship-diagram.drawio) |
+| SD-01 – Registration and Account Verification | [SVG](diagrams/uml/registration-sequence.svg) | [Draw.io](diagrams/uml/registration-sequence.drawio) |
+| SD-02 – Loan Application Submission | [SVG](diagrams/uml/loan-application-sequence.svg) | [Draw.io](diagrams/uml/loan-application-sequence.drawio) |
+| SD-03 – Loan Decision and Notification | [SVG](diagrams/uml/loan-decision-sequence.svg) | [Draw.io](diagrams/uml/loan-decision-sequence.drawio) |
+
+## Architecture Summary
+
+| Aspect | Proposed Design |
 |---|---|
-| `docs/01-requirement-analysis` | Functional requirements, business rules, and assumptions |
-| `docs/02-architecture` | High-level solution architecture and design decisions |
-| `docs/03-system-design` | Screen flow and entity relationship design |
-| `docs/04-api-design` | API specifications and integration design |
-| `docs/05-screen-design` | Screen specifications, behavior, and validations |
+| System Architecture | Client-Server |
+| Backend Architecture | Modular Monolith |
+| API Communication | REST API over HTTPS |
+| Database | Relational Database |
+| Document Storage | Private Object Storage |
+| External Integration | Service-Oriented Integration via Adapters |
+| Scalability | Horizontal Scaling Readiness |
+| Deployment | Single Backend Deployment Unit |
 
-## Diagrams
+## Design Considerations
 
-| Directory | Description |
-|---|---|
-| `diagrams/architecture` | System architecture diagrams |
-| `diagrams/process-flow` | Business and application process flows |
-| `diagrams/uml` | UML diagrams and interaction models |
-| `diagrams/data-model` | Entity Relationship Diagrams |
+The proposed solution is based on the assignment requirements and
+documented design assumptions.
 
-## Assets
+Technology selections, external integration contracts, and detailed
+operational configurations remain subject to further stakeholder
+confirmation.
 
-- `assets/wireframes`: Mobile application wireframes and screen references.
-
-## Proposed Technology and Design Artifacts
-
-Technology selections, architecture decisions, and integration approaches
-will be documented as part of the solution design.
+This repository contains solution design documentation only and does
+not include application implementation.
 
 ## Project Status
 
-Documentation and solution design: In Progress.
+Completed — Technical Assessment Design Deliverables.
+
+- [x] High-Level Design Architecture
+- [x] Screen Flow and Entity Relationship Diagram
+- [x] API Design
+- [x] Screen Behavior
+
+## Author
+
+**Rory Rinaldo**
+
+Technical Assessment – Solution Analyst
